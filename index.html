@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>基数比較ゲーム</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="title-screen" class="screen">
+        <h1>基数比較ゲーム</h1>
+        <p id="high-score-display">最高スコア: 0</p>
+        <button onclick="startGame()">ゲームを始める</button>
+    </div>
+
+    <div id="game-screen" class="screen" style="display: none;">
+        <div class="header">
+            <span id="score-display">SCORE: 0</span>
+            <span id="timer-display">TIME: 10</span>
+        </div>
+        <div class="card-container">
+            <div id="card0" class="card" onclick="checkAnswer(0)">
+                <div class="card-inner">
+        	    <div class="card-front">
+                        <div class="num"></div>
+                        <div class="base"></div>
+                    </div>
+                        <div class="card-back">
+                        <div class="result-text"></div>
+                    </div>
+                </div>
+            </div>
+            <div id="card1" class="card" onclick="checkAnswer(1)">
+                <div class="card-inner">
+        	    <div class="card-front">
+                        <div class="num"></div>
+                        <div class="base"></div>
+                    </div>
+                        <div class="card-back">
+                        <div class="result-text"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
